@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b0e14,50:1a1408,100:e2a24a&text=Haider%20Ali&fontColor=e4e7ee&fontSize=52&fontAlignY=32&desc=Senior%20Backend%20Engineer&descColor=e2a24a&descAlignY=52&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=E2A24A&center=true&vCenter=true&width=620&lines=Python+backend+systems+for+places+where+failure+is+expensive;Saudi+government+platforms+%C2%B7+regulated+enterprise;Multi-tenant+LLM+agents+with+audited+tool+calls;Distributed+services+%C2%B7+event-driven+architecture)](https://haiderali136a.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=E2A24A&center=true&vCenter=true&width=720&lines=Python+backend+systems+for+places+where+failure+is+expensive;Saudi+government+platforms+%C2%B7+regulated+enterprise;Multi-tenant+LLM+agents+with+audited+tool+calls;Distributed+services+%C2%B7+event-driven+architecture)](https://haiderali136a.github.io/)
 
 [![Location](https://img.shields.io/badge/Riyadh,_Saudi_Arabia-0b0e14?style=for-the-badge&logo=googlemaps&logoColor=e2a24a)](https://haiderali136a.github.io/)
 [![Experience](https://img.shields.io/badge/6+_years_in_production-0b0e14?style=for-the-badge&logo=python&logoColor=e2a24a)](https://haiderali136a.github.io/)
