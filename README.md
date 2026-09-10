@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b0e14,50:1a1408,100:e2a24a&text=Haider%20Ali&fontColor=e4e7ee&fontSize=52&fontAlignY=32&desc=Senior%20Backend%20Engineer&descColor=e2a24a&descAlignY=52&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=E2A24A&center=true&vCenter=true&width=620&lines=Python+backend+systems+that+stay+reliable+under+pressure;Distributed+services+%C2%B7+event-driven+architecture;RAG+%26+LLM-powered+systems+in+production;5%2C000%2B+transactions%2Fday+on+a+government+platform)](https://haiderali136a.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=E2A24A&center=true&vCenter=true&width=620&lines=Python+backend+systems+for+places+where+failure+is+expensive;Saudi+government+platforms+%C2%B7+regulated+enterprise;Multi-tenant+LLM+agents+with+audited+tool+calls;Distributed+services+%C2%B7+event-driven+architecture)](https://haiderali136a.github.io/)
 
 [![Location](https://img.shields.io/badge/Riyadh,_Saudi_Arabia-0b0e14?style=for-the-badge&logo=googlemaps&logoColor=e2a24a)](https://haiderali136a.github.io/)
 [![Experience](https://img.shields.io/badge/6+_years_in_production-0b0e14?style=for-the-badge&logo=python&logoColor=e2a24a)](https://haiderali136a.github.io/)
@@ -14,9 +14,11 @@
 
 ## About me
 
-I design and build Python backend systems that stay reliable under pressure — distributed services, event-driven architectures, data pipelines, and LLM-powered features, running in production for government platforms, enterprises, and startups.
+I build Python backend systems for places where failure is expensive: a correspondence platform used by Saudi government entities, regulated enterprise workflows, and LLM agents that act on real business data.
 
-Currently at **SITE (Saudi Information Technology Company)**, working on a secure government correspondence platform processing **5,000+ transactions daily** — RBAC across multiple authorization tiers, SOC 2-aligned audit logging with the ELK stack, and asynchronous workflows with Celery and Redis.
+Coming from government systems, I treat AI output the way I treat any other system action. Logged, permission-checked, and reviewable when something goes wrong.
+
+Currently at **SITE (Saudi Information Technology Company)**, where I lead the backend architecture for a secure correspondence platform serving Saudi government entities: role-based access control across four authorization tiers, SOC 2-aligned audit logging in the ELK stack, and asynchronous workflows with Celery and Redis.
 
 ## What I work with
 
@@ -24,8 +26,10 @@ Currently at **SITE (Saudi Information Technology Company)**, working on a secur
 runtime    python · django · fastapi · flask
 scale      celery · rabbitmq · redis · event-driven architecture · websockets
 data       postgresql · mariadb · pandas · etl/elt pipelines · airflow
-genai      rag · faiss · embeddings & vector search · tool & function calling
-infra      aws (lambda, ecs, s3, rds) · azure · docker · kubernetes · ci/cd
+genai      rag · langgraph · pgvector · faiss · embeddings & vector search
+           tool & function calling · agent state · multi-tenancy
+infra      aws (lambda, ecs, s3, rds, sagemaker) · azure · docker · kubernetes
+           argo cd · ci/cd
 quality    pytest · sonarqube · soc 2-aligned controls · oauth2/jwt · code review
 ```
 
@@ -33,18 +37,19 @@ quality    pytest · sonarqube · soc 2-aligned controls · oauth2/jwt · code r
 
 | Period | Role | Company | Highlights |
 |---|---|---|---|
-| 2024 – now | Senior Software Engineer | **SITE** · Riyadh 🇸🇦 | Secure gov correspondence platform, 5K+ txns/day, RBAC, SOC 2-aligned audit logging |
-| 2021 – 2024 | Software Engineer, Backend | Kavtech · Lahore | Multi-league sports data platform, ETL/ELT pipelines, AWS Lambda/ECS migration |
-| 2020 – 2021 | Python Developer | Magnetar Solutions | Land & property platforms, Flask APIs, RabbitMQ on Azure |
-| 2018 – 2020 | Junior Software Engineer | Ebiz Ltd. | Django e-commerce backends, Shopify/Stripe/PayPal integrations |
+| 2024 – now | Senior Software Engineer | **SITE** · Riyadh 🇸🇦 | Backend architecture for a secure government correspondence platform, RBAC across four tiers, SOC 2-aligned audit logging, governed DMS |
+| 2023 – 2024 | Senior Software Engineer | Arbisoft · Lahore | Serverless orchestration on AWS Lambda for Insurify, concurrent quote dispatch across carriers, SOAP integrations under TDD |
+| 2021 – 2023 | Software Engineer, Backend | Kavtech · Lahore | Multi-league sports data platform, ETL/ELT pipelines, EC2 to Lambda/ECS migration, Kubernetes onboarding |
+| 2020 – 2021 | Python Developer | Magnetar Solutions | Land and property platforms, Flask APIs, RabbitMQ on Azure |
+| 2018 – 2020 | Junior Software Engineer | Ebiz Ltd. | Django e-commerce backends, Shopify, Stripe and PayPal integrations |
 
 ## Selected work
 
-Most of my production work lives in private and government repositories, so the full story is on my portfolio — including an architecture deep-dive with the reasoning behind key decisions.
+Most of my production work lives in private and government repositories, so the full story is on my portfolio, including an architecture deep-dive with the reasoning behind key decisions.
 
-- **LLM-Powered E-commerce Assistant** — production RAG pipeline with FAISS vector search and tool-calling that triggers permission-checked backend actions. Deployed on AWS.
-- **AI CCTV Violation Detection (DP World)** — modular backend separating web services from AI inference, RabbitMQ messaging pipelines, YOLO-based detection at 95%+ accuracy.
-- **HomeKnock Real Estate Platform** — backend for Agent/Seller/Customer portals with role-based permissions and full transaction lifecycle management.
+- **Multi-Tenant LLM Agent, E-commerce Operations.** RAG over product catalogs, FAQs and operational docs, with a LangGraph agent that rewrites and classifies each query, then routes it to knowledge retrieval or a business action. Tool calls are constrained by structured inputs, application-level authorization and tenant permissions. Retrieval migrated from FAISS to pgvector for persistent, tenant-aware search. Every model call, tool call and retrieval result is logged so interactions can be audited and replayed.
+- **AI CCTV Violation Detection, DP World.** Web services and AI inference deployed as separate Kubernetes workloads so GPU processing could not affect API availability, with RabbitMQ decoupling camera flows. YOLO-based PPE and zone-intrusion detection across 120+ cameras at 95%+ accuracy.
+- **HomeKnock Real Estate Platform.** Backend for Agent, Seller and Customer portals with role-based permissions and full listing, offer and transaction lifecycle management.
 
 📐 **[See the architecture deep-dive →](https://haiderali136a.github.io/#case-study)**
 
