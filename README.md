@@ -26,8 +26,8 @@ Currently at **SITE (Saudi Information Technology Company)**, where I lead the b
 runtime    python · django · fastapi · flask
 scale      celery · rabbitmq · redis · event-driven architecture · websockets
 data       postgresql · mariadb · pandas · etl/elt pipelines · airflow
-genai      rag · langgraph · pgvector · faiss · embeddings & vector search
-           tool & function calling · agent state · multi-tenancy
+genai      rag · langgraph · langsmith · pgvector · faiss · embeddings & vector search
+           tool & function calling · agent state · multi-tenancy · llm evaluation
 infra      aws (lambda, ecs, s3, rds, sagemaker) · azure · docker · kubernetes
            argo cd · ci/cd
 quality    pytest · sonarqube · soc 2-aligned controls · oauth2/jwt · code review
@@ -37,7 +37,7 @@ quality    pytest · sonarqube · soc 2-aligned controls · oauth2/jwt · code r
 
 | Period | Role | Company | Highlights |
 |---|---|---|---|
-| 2024 – now | Senior Software Engineer | **SITE** · Riyadh 🇸🇦 | Backend architecture for a secure government correspondence platform, RBAC across four tiers, SOC 2-aligned audit logging, governed DMS |
+| 2024 – now | Senior Software Engineer | **SITE** · Riyadh 🇸🇦 | Backend architecture for a secure government correspondence platform, RBAC across four tiers, SOC 2-aligned audit logging, governed DMS, dashboard queries cut from about 15s to 2-3s |
 | 2023 – 2024 | Senior Software Engineer | Arbisoft · Lahore | Serverless orchestration on AWS Lambda for Insurify, concurrent quote dispatch across carriers, SOAP integrations under TDD |
 | 2021 – 2023 | Software Engineer, Backend | Kavtech · Lahore | Multi-league sports data platform, ETL/ELT pipelines, EC2 to Lambda/ECS migration, Kubernetes onboarding |
 | 2020 – 2021 | Python Developer | Magnetar Solutions | Land and property platforms, Flask APIs, RabbitMQ on Azure |
@@ -47,7 +47,7 @@ quality    pytest · sonarqube · soc 2-aligned controls · oauth2/jwt · code r
 
 Most of my production work lives in private and government repositories, so the full story is on my portfolio, including an architecture deep-dive with the reasoning behind key decisions.
 
-- **Multi-Tenant LLM Agent, E-commerce Operations.** RAG over product catalogs, FAQs and operational docs, with a LangGraph agent that rewrites and classifies each query, then routes it to knowledge retrieval or a business action. Tool calls are constrained by structured inputs, application-level authorization and tenant permissions. Retrieval migrated from FAISS to pgvector for persistent, tenant-aware search. Every model call, tool call and retrieval result is logged so interactions can be audited and replayed.
+- **Multi-Tenant LLM Agent, E-commerce Operations.** RAG over product catalogs, FAQs and operational docs, with a LangGraph agent that rewrites and classifies each query, then routes it to knowledge retrieval or a business action. Tool calls are constrained by structured inputs, application-level authorization and tenant permissions. Retrieval migrated from FAISS to pgvector for persistent, tenant-aware search. Every model call, tool call and retrieval result is traced in LangSmith so interactions can be audited and replayed. In a separate [open-source experiment](https://github.com/haiderali136a/store-assistant-lab) on the same answer flow, repeated runs showed structured checks passing answers that still added details the source never stated; the fix renders replies from verified fields.
 - **AI CCTV Violation Detection, DP World.** Web services and AI inference deployed as separate Kubernetes workloads so GPU processing could not affect API availability, with RabbitMQ decoupling camera flows. YOLO-based PPE and zone-intrusion detection across 120+ cameras at 95%+ accuracy.
 - **HomeKnock Real Estate Platform.** Backend for Agent, Seller and Customer portals with role-based permissions and full listing, offer and transaction lifecycle management.
 
